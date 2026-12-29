@@ -4602,7 +4602,7 @@
   </url>
   <url>
     <loc>https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/how-to-get-a-book-published/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/"/>
@@ -4612,7 +4612,7 @@
   </url>
   <url>
     <loc>https://dualpenbooks.com/en/articles/how-to-get-a-book-published/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/how-to-get-a-book-published/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/"/>
@@ -4622,7 +4622,7 @@
   </url>
   <url>
     <loc>https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/how-to-get-a-book-published/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/"/>
@@ -4632,7 +4632,7 @@
   </url>
   <url>
     <loc>https://dualpenbooks.com/de/artikel/verlag-finden-fuer-eigenes-buch/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/how-to-get-a-book-published/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/"/>
@@ -4642,7 +4642,7 @@
   </url>
   <url>
     <loc>https://dualpenbooks.com/es/articulos/enviar-manuscritos-a-editoriales/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/come-farsi-pubblicare-un-libro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/how-to-get-a-book-published/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/comment-faire-publier-un-livre/"/>
@@ -5249,5 +5249,55 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/drehbuch-schreiben/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/como-escribir-un-guion-de-cine/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/come-scrivere-una-sceneggiatura/"/>
+  </url>
+  <url>
+    <loc>https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+  </url>
+  <url>
+    <loc>https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+  </url>
+  <url>
+    <loc>https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+  </url>
+  <url>
+    <loc>https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+  </url>
+  <url>
+    <loc>https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dualpenbooks.com/en/articles/turn-thesis-into-a-book/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dualpenbooks.com/fr/articles/publier-son-memoire-en-livre/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dualpenbooks.com/de/artikel/masterarbeit-als-buch-veroeffentlichen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dualpenbooks.com/es/articulos/publicar-tesis-como-libro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dualpenbooks.com/articoli/pubblicare-la-tesi-come-libro/"/>
   </url>
 </urlset>
